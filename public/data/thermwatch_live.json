@@ -1,7 +1,7 @@
 {
  "contract_version": "thermwatch-contract-v2",
  "mode": "LIVE",
- "generated_at": "2026-12-29T17:14:52+00:00",
+ "generated_at": "2026-12-29T23:36:19+00:00",
  "data_timestamp": null,
  "pipeline_status": "LIVE_FEED_UNAVAILABLE",
  "pipeline_status_detail": "FIRMS credentials missing or rejected",
